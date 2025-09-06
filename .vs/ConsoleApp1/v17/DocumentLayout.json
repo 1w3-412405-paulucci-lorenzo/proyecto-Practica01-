@@ -1,0 +1,151 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\loren\\source\\repos\\ConsoleApp1\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4A16E3D4-970A-48FC-A239-2099A62A30A0}|..\\proyectoPractica01\\proyectoPractica01\\proyectoPractica01.csproj|c:\\users\\loren\\source\\repos\\proyectopractica01\\proyectopractica01\\data\\interfaces\\idetallerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A16E3D4-970A-48FC-A239-2099A62A30A0}|..\\proyectoPractica01\\proyectoPractica01\\proyectoPractica01.csproj|c:\\users\\loren\\source\\repos\\proyectopractica01\\proyectopractica01\\data\\helpers\\spparameter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A16E3D4-970A-48FC-A239-2099A62A30A0}|..\\proyectoPractica01\\proyectoPractica01\\proyectoPractica01.csproj|c:\\users\\loren\\source\\repos\\proyectopractica01\\proyectopractica01\\data\\helpers\\datahelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AB3D67C6-8A14-4F1A-9A99-32520D0FC7A9}|ConsoleApp1\\ConsoleApp1.csproj|C:\\Users\\loren\\source\\repos\\ConsoleApp1\\consoleapp1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AB3D67C6-8A14-4F1A-9A99-32520D0FC7A9}|ConsoleApp1\\ConsoleApp1.csproj|solutionrelative:consoleapp1\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A16E3D4-970A-48FC-A239-2099A62A30A0}|..\\proyectoPractica01\\proyectoPractica01\\proyectoPractica01.csproj|c:\\users\\loren\\source\\repos\\proyectopractica01\\proyectopractica01\\services\\detalleservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A16E3D4-970A-48FC-A239-2099A62A30A0}|..\\proyectoPractica01\\proyectoPractica01\\proyectoPractica01.csproj|c:\\users\\loren\\source\\repos\\proyectopractica01\\proyectopractica01\\data\\implementations\\detallerepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4A16E3D4-970A-48FC-A239-2099A62A30A0}|..\\proyectoPractica01\\proyectoPractica01\\proyectoPractica01.csproj|c:\\users\\loren\\source\\repos\\proyectopractica01\\proyectopractica01\\domain\\detallefactura.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{aa2115a1-9712-457b-9047-dbb71ca2cdd2}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "IDetalleRepository.cs",
+              "DocumentMoniker": "C:\\Users\\loren\\source\\repos\\proyectoPractica01\\proyectoPractica01\\Data\\Interfaces\\IDetalleRepository.cs",
+              "RelativeDocumentMoniker": "..\\proyectoPractica01\\proyectoPractica01\\Data\\Interfaces\\IDetalleRepository.cs",
+              "ToolTip": "C:\\Users\\loren\\source\\repos\\proyectoPractica01\\proyectoPractica01\\Data\\Interfaces\\IDetalleRepository.cs",
+              "RelativeToolTip": "..\\proyectoPractica01\\proyectoPractica01\\Data\\Interfaces\\IDetalleRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T19:44:48.318Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\loren\\source\\repos\\ConsoleApp1\\ConsoleApp1\\Program.cs",
+              "RelativeDocumentMoniker": "ConsoleApp1\\Program.cs",
+              "ToolTip": "C:\\Users\\loren\\source\\repos\\ConsoleApp1\\ConsoleApp1\\Program.cs",
+              "RelativeToolTip": "ConsoleApp1\\Program.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAAwCUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T15:42:20.121Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DataHelper.cs",
+              "DocumentMoniker": "C:\\Users\\loren\\source\\repos\\proyectoPractica01\\proyectoPractica01\\Data\\Helpers\\DataHelper.cs",
+              "RelativeDocumentMoniker": "..\\proyectoPractica01\\proyectoPractica01\\Data\\Helpers\\DataHelper.cs",
+              "ToolTip": "C:\\Users\\loren\\source\\repos\\proyectoPractica01\\proyectoPractica01\\Data\\Helpers\\DataHelper.cs",
+              "RelativeToolTip": "..\\proyectoPractica01\\proyectoPractica01\\Data\\Helpers\\DataHelper.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAIwFcAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T17:36:23.579Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "SpParameter.cs",
+              "DocumentMoniker": "C:\\Users\\loren\\source\\repos\\proyectoPractica01\\proyectoPractica01\\Data\\Helpers\\SpParameter.cs",
+              "RelativeDocumentMoniker": "..\\proyectoPractica01\\proyectoPractica01\\Data\\Helpers\\SpParameter.cs",
+              "ToolTip": "C:\\Users\\loren\\source\\repos\\proyectoPractica01\\proyectoPractica01\\Data\\Helpers\\SpParameter.cs",
+              "RelativeToolTip": "..\\proyectoPractica01\\proyectoPractica01\\Data\\Helpers\\SpParameter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T20:50:22.738Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DetalleService.cs",
+              "DocumentMoniker": "C:\\Users\\loren\\source\\repos\\proyectoPractica01\\proyectoPractica01\\Services\\DetalleService.cs",
+              "RelativeDocumentMoniker": "..\\proyectoPractica01\\proyectoPractica01\\Services\\DetalleService.cs",
+              "ToolTip": "C:\\Users\\loren\\source\\repos\\proyectoPractica01\\proyectoPractica01\\Services\\DetalleService.cs",
+              "RelativeToolTip": "..\\proyectoPractica01\\proyectoPractica01\\Services\\DetalleService.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAASwDEAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T20:38:56.902Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{56df62a4-05a3-4e5b-aa1a-99371ccfb997}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "DetalleRepository.cs",
+              "DocumentMoniker": "C:\\Users\\loren\\source\\repos\\proyectoPractica01\\proyectoPractica01\\Data\\Implementations\\DetalleRepository.cs",
+              "RelativeDocumentMoniker": "..\\proyectoPractica01\\proyectoPractica01\\Data\\Implementations\\DetalleRepository.cs",
+              "ToolTip": "C:\\Users\\loren\\source\\repos\\proyectoPractica01\\proyectoPractica01\\Data\\Implementations\\DetalleRepository.cs",
+              "RelativeToolTip": "..\\proyectoPractica01\\proyectoPractica01\\Data\\Implementations\\DetalleRepository.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAB0AAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T20:38:51.46Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "DetalleFactura.cs",
+              "DocumentMoniker": "C:\\Users\\loren\\source\\repos\\proyectoPractica01\\proyectoPractica01\\Domain\\DetalleFactura.cs",
+              "RelativeDocumentMoniker": "..\\proyectoPractica01\\proyectoPractica01\\Domain\\DetalleFactura.cs",
+              "ToolTip": "C:\\Users\\loren\\source\\repos\\proyectoPractica01\\proyectoPractica01\\Domain\\DetalleFactura.cs",
+              "RelativeToolTip": "..\\proyectoPractica01\\proyectoPractica01\\Domain\\DetalleFactura.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-04T19:46:19.136Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
